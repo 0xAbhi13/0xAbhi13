@@ -93,7 +93,7 @@ My personal developer portfolio showcasing my projects, skills and work.
 
 **Built with:** `HTML` `CSS` `JavaScript`
 
-🌐 **Live:** https://0xabhi13.github.io/MyPortfolio/
+🌐 **Live:** https://0xabhi13.bond
 
 ---
 
