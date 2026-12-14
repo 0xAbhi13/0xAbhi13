@@ -136,7 +136,7 @@ My personal developer portfolio showcasing my projects, skills and work.
 
 [![GitHub](https://img.shields.io/badge/GitHub-0xAbhi13-181717?style=for-the-badge\&logo=github)](https://github.com/0xAbhi13)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0xAbhi13-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/0xAbhi13)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0xAbhi13-00FFF7?style=for-the-badge\&logo=google-chrome\&logoColor=black)](https://0xabhi13.github.io/MyPortfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0xAbhi13-00FFF7?style=for-the-badge\&logo=google-chrome\&logoColor=black)](https://0xabhi13.bond/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:contact.0xabhi13@gmail.com)
 
 </div>
